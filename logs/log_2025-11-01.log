@@ -1,0 +1,29 @@
+2025-11-01 01:30:43,393 - INFO - Start pipeline...
+2025-11-01 01:30:43,402 - INFO - data loaded and processed
+2025-11-01 01:30:45,766 - INFO - Use pytorch device_name: mps
+2025-11-01 01:30:45,766 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-01 01:30:50,627 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-11-01 01:30:52,170 - INFO - Vector store build sucessfully...
+2025-11-01 01:30:52,170 - INFO - Pipeline built sucessfully....
+2025-11-01 01:31:41,648 - INFO - Intializing Recommdation Pipeline
+2025-11-01 01:31:43,600 - INFO - Use pytorch device_name: mps
+2025-11-01 01:31:43,600 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-01 01:31:47,457 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-11-01 01:31:47,577 - INFO - Pipleine intialized sucesfully...
+2025-11-01 01:32:07,596 - INFO - Intializing Recommdation Pipeline
+2025-11-01 01:32:09,369 - INFO - Use pytorch device_name: mps
+2025-11-01 01:32:09,369 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-01 01:32:14,534 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-11-01 01:32:14,720 - INFO - Pipleine intialized sucesfully...
+2025-11-01 01:32:24,851 - INFO - received a querry action anime
+2025-11-01 01:32:27,119 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 01:32:27,136 - INFO - recomendation generated sucessfully...
+2025-11-01 01:32:58,487 - INFO - received a querry demonslyer
+2025-11-01 01:32:59,878 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 01:32:59,880 - INFO - recomendation generated sucessfully...
+2025-11-01 01:33:23,437 - INFO - received a querry attack on titan
+2025-11-01 01:33:24,391 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 01:33:24,393 - INFO - recomendation generated sucessfully...
+2025-11-01 01:33:41,991 - INFO - received a querry adult anime
+2025-11-01 01:33:42,749 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 01:33:42,752 - INFO - recomendation generated sucessfully...
